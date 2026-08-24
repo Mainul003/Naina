@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ox:#6E1C1C; --paper:#F6F3EE; --paper2:#EFEBE4; --ink:#16110F;
+    --muted:#6B6259; --line:rgba(22,17,15,0.14); --card:rgba(255,255,255,0.55);
+  }
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--ox);text-decoration:none}
+  a:hover{color:var(--ink)}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+</style>
+</helmet>
+<div style="max-width:1180px;margin:0 auto;padding:0 32px 96px">
+
+  <nav style="position:sticky;top:0;z-index:20;display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding:20px 0 16px;background:linear-gradient(180deg,var(--paper) 72%,rgba(246,243,238,0));backdrop-filter:blur(4px)">
+    <a href="#top" style="font-family:'Instrument Serif',serif;font-size:22px;letter-spacing:0.01em;color:var(--ink)">Naina Sadeque</a>
+    <div style="display:flex;gap:26px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase">
+      <a href="#projects" style="color:var(--muted)">Projects</a>
+      <a href="#experience" style="color:var(--muted)">Experience</a>
+      <a href="#skills" style="color:var(--muted)">Skills</a>
+      <a href="#education" style="color:var(--muted)">Education</a>
+      <a href="#contact" style="color:var(--muted)">Contact</a>
+    </div>
+  </nav>
+
+  <header id="top" style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:56px;align-items:end;padding:48px 0 40px;border-bottom:1px solid var(--line);animation:rise 700ms ease both">
+    <div>
+      <div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--ox)">
+        <span style="width:26px;height:1px;background:var(--ox);display:inline-block"></span>
+        Software Quality Assurance Engineer
+      </div>
+      <h1 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:88px;line-height:0.95;letter-spacing:-0.02em;margin:22px 0 0">Quality is a<br /><em style="color:var(--ox)">decision</em>, made<br />before release.</h1>
+      <p style="font-size:20px;line-height:1.55;color:var(--muted);max-width:44ch;margin:26px 0 0;text-wrap:pretty">Three and a half years testing CMS, ticketing, and real-time data platforms — functional, regression, API, and AI-assisted testing. Currently with WebAlive, remote from Dhaka.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+        <a href="mailto:nsadeque222@gmail.com" style="display:inline-flex;align-items:center;gap:8px;padding:13px 22px;background:var(--ox);color:#fff;border-radius:2px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase" style-hover="background:var(--ink);color:#fff">Get in touch</a>
+        <a href="assets/Naina-Sadeque-SQA.pdf" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border:1px solid var(--line);color:var(--ink);border-radius:2px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase" style-hover="border-color:var(--ox);color:var(--ox)">Download CV</a>
+        <a href="https://linkedin.com/in/naina-sadeque/" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border:1px solid var(--line);color:var(--ink);border-radius:2px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase" style-hover="border-color:var(--ox);color:var(--ox)">LinkedIn</a>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div style="position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--ox);opacity:0.35;border-radius:2px"></div>
+      <img src="assets/hero.png" alt="Naina Sadeque at work" style="position:relative;width:100%;height:440px;object-fit:cover;object-position:60% 20%;border-radius:2px;filter:grayscale(1) contrast(1.04)" />
+    </div>
+  </header>
+
+  <sc-if value="{{ showStats }}" hint-placeholder-val="{{ true }}">
+  <section style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-top:none">
+    <div style="background:var(--paper);padding:26px 24px">
+      <div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1;color:var(--ox)">600+</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">Exploratory sessions</div>
+    </div>
+    <div style="background:var(--paper);padding:26px 24px">
+      <div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1;color:var(--ox)">Zero</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">Critical production bugs, 3 releases</div>
+    </div>
+    <div style="background:var(--paper);padding:26px 24px">
+      <div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1;color:var(--ox)">4</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">Products shipped &amp; tested</div>
+    </div>
+    <div style="background:var(--paper);padding:26px 24px">
+      <div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1;color:var(--ox)">3.5 yrs</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">In QA since Oct 2022</div>
+    </div>
+  </section>
+  </sc-if>
+
+  <section id="projects" style="padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);padding-bottom:18px">
+      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;margin:0;letter-spacing:-0.01em">Completed projects</h2>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)">04 platforms</span>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px">
+
+      <a href="https://www.webcommander.com/" target="_blank" style="display:block;padding:30px;border:1px solid var(--line);border-radius:3px;background:var(--card);color:var(--ink);transition:transform 220ms ease,border-color 220ms ease,box-shadow 220ms ease" style-hover="transform:translateY(-4px);border-color:var(--ox);box-shadow:0 18px 40px -28px rgba(22,17,15,0.5)">
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">
+          <span>eCommerce CMS</span><span>01</span>
+        </div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;margin:18px 0 10px">WebCommander</h3>
+        <p style="font-size:17px;line-height:1.55;color:var(--muted);margin:0 0 20px;text-wrap:pretty">Website editor and management CMS in the shape of Shopify. Functional, regression, UI and end-to-end testing, plus Playwright automation and AI/MCP testing workflows.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">E2E</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Playwright</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Regression</span>
+        </div>
+        <div style="margin-top:22px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;color:var(--ox)">webcommander.com →</div>
+      </a>
+
+      <a href="https://www.eventbookings.com/" target="_blank" style="display:block;padding:30px;border:1px solid var(--line);border-radius:3px;background:var(--card);color:var(--ink);transition:transform 220ms ease,border-color 220ms ease,box-shadow 220ms ease" style-hover="transform:translateY(-4px);border-color:var(--ox);box-shadow:0 18px 40px -28px rgba(22,17,15,0.5)">
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">
+          <span>Ticketing platform</span><span>02</span>
+        </div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;margin:18px 0 10px">EventBookings</h3>
+        <p style="font-size:17px;line-height:1.55;color:var(--muted);margin:0 0 20px;text-wrap:pretty">Online and physical event booking and ticketing platform. Payment and booking-flow coverage, API testing with Postman, defect triage with the development team.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">API</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Payments</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Mobile web</span>
+        </div>
+        <div style="margin-top:22px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;color:var(--ox)">eventbookings.com →</div>
+      </a>
+
+      <a href="https://www.mininghub.com/" target="_blank" style="display:block;padding:30px;border:1px solid var(--line);border-radius:3px;background:var(--card);color:var(--ink);transition:transform 220ms ease,border-color 220ms ease,box-shadow 220ms ease" style-hover="transform:translateY(-4px);border-color:var(--ox);box-shadow:0 18px 40px -28px rgba(22,17,15,0.5)">
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">
+          <span>Real-time data</span><span>03</span>
+        </div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;margin:18px 0 10px">Mining Bull</h3>
+        <p style="font-size:17px;line-height:1.55;color:var(--muted);margin:0 0 20px;text-wrap:pretty">Global mining data and real-time commodity tracking platform. Data-accuracy validation, dashboard regression, and load checks with JMeter.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">JMeter</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Data validation</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Dashboards</span>
+        </div>
+        <div style="margin-top:22px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;color:var(--ox)">mininghub.com →</div>
+      </a>
+
+      <a href="https://services.reedgraduations.com.au/" target="_blank" style="display:block;padding:30px;border:1px solid var(--line);border-radius:3px;background:var(--card);color:var(--ink);transition:transform 220ms ease,border-color 220ms ease,box-shadow 220ms ease" style-hover="transform:translateY(-4px);border-color:var(--ox);box-shadow:0 18px 40px -28px rgba(22,17,15,0.5)">
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">
+          <span>Education services</span><span>04</span>
+        </div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;margin:18px 0 10px">RGS</h3>
+        <p style="font-size:17px;line-height:1.55;color:var(--muted);margin:0 0 20px;text-wrap:pretty">Graduation service provider for 24+ Australian universities. Multi-tenant flow testing, exploratory sessions, and visual regression testing to remove recurring UI inconsistencies.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Visual regression</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Exploratory</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)">Multi-tenant</span>
+        </div>
+        <div style="margin-top:22px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;color:var(--ox)">services.reedgraduations.com.au →</div>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="experience" style="padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);padding-bottom:18px">
+      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;margin:0;letter-spacing:-0.01em">Professional experience</h2>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)">2022 — now</span>
+    </div>
+
+    <div style="display:grid;grid-template-columns:220px 1fr;gap:40px;padding:38px 0;border-bottom:1px solid var(--line)">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ox)">Feb 2026 — present</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:28px;margin-top:10px"><a href="https://www.webalive.com.au/" target="_blank" style="color:var(--ink)" style-hover="color:var(--ox)">WebAlive</a></div>
+        <div style="font-size:16px;color:var(--muted)">Remote · Australia</div>
+      </div>
+      <div>
+        <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:22px;margin:0 0 14px">Software Quality Assurance</h3>
+        <ul style="margin:0;padding-left:20px;font-size:18px;line-height:1.6;color:var(--muted);display:grid;gap:8px">
+          <li>Testing WebCommander CMS through functional, regression, UI, and end-to-end testing.</li>
+          <li>Performing AI and MCP testing using Claude Code and AI-assisted testing workflows.</li>
+          <li>Developing automated tests using Playwright and validating web application functionality.</li>
+          <li>Performing API testing, bug reporting, test case preparation, and collaborating with development teams.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:220px 1fr;gap:40px;padding:38px 0;border-bottom:1px solid var(--line)">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)">Oct 2022 — Jan 2026</div>
+        <div style="font-family:'Instrument Serif',serif;font-size:28px;margin-top:10px"><a href="https://www.bitmascot.com/" target="_blank" style="color:var(--ink)" style-hover="color:var(--ox)">Bit Mascot (Pvt.) Ltd</a></div>
+        <div style="font-size:16px;color:var(--muted)">Dhaka, Bangladesh</div>
+      </div>
+      <div>
+        <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:22px;margin:0 0 14px">Software Quality Assurance</h3>
+        <ul style="margin:0;padding-left:20px;font-size:18px;line-height:1.6;color:var(--muted);display:grid;gap:8px">
+          <li>Performed functional, regression, API, mobile, web, and exploratory testing.</li>
+          <li>Created test cases, identified defects, and managed bug tracking and resolution.</li>
+          <li>Conducted 600+ exploratory test sessions across multiple projects.</li>
+          <li>Worked with Postman, JMeter, Jira, Confluence, and GitHub.</li>
+        </ul>
+        <div style="margin-top:22px;padding:18px 20px;border-left:2px solid var(--ox);background:var(--paper2)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox);margin-bottom:10px">Key achievements</div>
+          <div style="font-size:18px;line-height:1.6">Achieved zero critical production bugs across three consecutive releases. Implemented visual regression testing to reduce recurring UI inconsistencies.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="padding:96px 0 0">
+    <div style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:start">
+      <div>
+        <img src="assets/portrait.png" alt="Naina Sadeque" style="width:100%;max-width:320px;border-radius:3px;background:var(--paper2);display:block" />
+        <p style="font-size:19px;line-height:1.6;color:var(--muted);margin:26px 0 0;max-width:34ch;text-wrap:pretty">I test the way users behave, then write it down so it stays fixed. Clear reports, reproducible steps, and coverage that holds up release after release.</p>
+      </div>
+      <div>
+        <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;margin:0 0 18px;letter-spacing:-0.01em;border-bottom:1px solid var(--line);padding-bottom:18px">Technical knowledge &amp; tools</h2>
+        <div style="display:grid;gap:22px;margin-top:26px">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox);margin-bottom:12px">Testing</div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Functional</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Regression</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">API</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Mobile &amp; web</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Exploratory</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">AI &amp; MCP testing</span>
+            </div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox);margin-bottom:12px">Tools</div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Postman</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">JMeter</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Jira</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Confluence</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">GitHub</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Playwright</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Claude Code</span>
+            </div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox);margin-bottom:12px">Documentation &amp; bug reporting</div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Test cases</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Bug reports</span>
+              <span style="font-size:17px;padding:9px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card)">Requirements analysis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" style="padding:96px 0 0">
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;margin:0;letter-spacing:-0.01em;border-bottom:1px solid var(--line);padding-bottom:18px">Education &amp; certificates</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px">
+      <div style="padding:28px;border:1px solid var(--line);border-radius:3px;background:var(--card)">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">2016 — 2022</div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin:16px 0 8px;line-height:1.2">Bachelor of Business Administration in Management Information Systems</h3>
+        <a href="https://www.uiu.ac.bd/" target="_blank" style="font-size:17px">United International University</a>
+        <div style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;color:var(--muted)">CGPA 3.12 / 4.00 · Club Moderator</div>
+      </div>
+      <div style="padding:28px;border:1px solid var(--line);border-radius:3px;background:var(--card)">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">2014 — 2016</div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin:16px 0 8px;line-height:1.2">Higher Secondary School in Business Studies</h3>
+        <div style="font-size:17px;color:var(--muted)">Agroni School and College</div>
+        <div style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;color:var(--muted)">GPA 4.0 / 5.0</div>
+      </div>
+      <div style="padding:28px;border:1px solid var(--line);border-radius:3px;background:var(--paper2)">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ox)">Certificates</div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin:16px 0 8px;line-height:1.2">Digital Marketing</h3>
+        <div style="font-size:17px;color:var(--muted)">CodersTrust · 2020</div>
+        <div style="height:1px;background:var(--line);margin:20px 0"></div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin:0 0 8px;line-height:1.2">Workshop on Web Development</h3>
+        <div style="font-size:17px;color:var(--muted)">United International University</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="margin-top:96px;padding:56px;border:1px solid var(--line);border-radius:3px;background:var(--paper2);display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center">
+    <div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--ox)">Open to QA roles</div>
+      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:52px;margin:16px 0 0;line-height:1.05;letter-spacing:-0.01em">Let's talk about<br />your release quality.</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:28px;margin-top:26px;font-size:18px">
+        <a href="mailto:nsadeque222@gmail.com">nsadeque222@gmail.com</a>
+        <a href="tel:+8801622592134" style="color:var(--ink)" style-hover="color:var(--ox)">+880 1622 592134</a>
+        <span style="color:var(--muted)">Mohammadpur, Dhaka 1207</span>
+      </div>
+    </div>
+    <div style="display:grid;gap:12px">
+      <a href="mailto:nsadeque222@gmail.com" style="text-align:center;padding:15px 28px;background:var(--ox);color:#fff;border-radius:2px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase" style-hover="background:var(--ink)">Email Naina</a>
+      <a href="https://linkedin.com/in/naina-sadeque/" target="_blank" style="text-align:center;padding:15px 28px;border:1px solid var(--line);color:var(--ink);border-radius:2px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase" style-hover="border-color:var(--ox);color:var(--ox)">LinkedIn profile</a>
+    </div>
+  </section>
+
+  <footer style="margin-top:40px;display:flex;justify-content:space-between;gap:24px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)">
+    <span>Naina Sadeque — Software Quality Assurance</span>
+    <span>Dhaka, Bangladesh</span>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#6E1C1C&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#6E1C1C&quot;,&quot;#0E3B36&quot;,&quot;#1F3A6E&quot;,&quot;#3A2145&quot;],&quot;section&quot;:&quot;Theme&quot;},&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;paper&quot;,&quot;options&quot;:[&quot;paper&quot;,&quot;ink&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Theme&quot;},&quot;showStats&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
+class Component extends DCLogic {
+  componentDidMount() { this.applyTheme(); }
+  componentDidUpdate() { this.applyTheme(); }
+  applyTheme() {
+    const r = document.documentElement.style;
+    r.setProperty('--ox', this.props.accentColor ?? '#6E1C1C');
+    if ((this.props.theme ?? 'paper') === 'ink') {
+      r.setProperty('--paper', '#14110F');
+      r.setProperty('--paper2', '#1C1815');
+      r.setProperty('--ink', '#F3EFE9');
+      r.setProperty('--muted', '#A49A8E');
+      r.setProperty('--line', 'rgba(243,239,233,0.16)');
+      r.setProperty('--card', 'rgba(255,255,255,0.04)');
+    } else {
+      r.setProperty('--paper', '#F6F3EE');
+      r.setProperty('--paper2', '#EFEBE4');
+      r.setProperty('--ink', '#16110F');
+      r.setProperty('--muted', '#6B6259');
+      r.setProperty('--line', 'rgba(22,17,15,0.14)');
+      r.setProperty('--card', 'rgba(255,255,255,0.55)');
+    }
+  }
+  renderVals() { return { showStats: this.props.showStats ?? true }; }
+}
+</script>
+</body>
+</html>
